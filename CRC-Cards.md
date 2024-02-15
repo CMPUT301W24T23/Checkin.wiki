@@ -1,0 +1,1 @@
+![Crc cards](https://raw.githubusercontent.com/CMPUT301W24T23/Checkin/Milestone2/doc/CRC/CRC%20cards.png)
