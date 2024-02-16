@@ -1,6 +1,7 @@
-## [Project Backlog Issues Page](https://github.com/CMPUT301W24T23/Checkin/issues?q=is%3Aissue+is%3Aopen)
+### Project Backlog
+# [Project Backlog Issues Page](https://github.com/CMPUT301W24T23/Checkin/issues?q=is%3Aissue+is%3Aopen)
 
-## [Project Backlog To-Do Board](https://github.com/orgs/CMPUT301W24T23/projects/2/views/2)
+# [Project Backlog To-Do Board](https://github.com/orgs/CMPUT301W24T23/projects/2/views/2)
 
 ## Project Backlog (Text)
 ====================================================
