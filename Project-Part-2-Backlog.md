@@ -1,8 +1,8 @@
 ## [Project Backlog Issues Page](https://github.com/CMPUT301W24T23/Checkin/issues?q=is%3Aissue+is%3Aopen)
 
+##
 
-
-
+## Project Backlog (Text)
 ====================================================
 
 Backlog for features to be implemented.
