@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W24T23/Checkin/blob/main/doc/Scrum%20Meetings.pdf)
+[Scrum Meetings Record](https://github.com/CMPUT301W24T23/Checkin/blob/main/doc/Scrum%20Meetings.pdf)
