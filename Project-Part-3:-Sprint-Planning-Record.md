@@ -1,1 +1,1 @@
-[Scrum Meetings Record for Project Part 3](https://github.com/CMPUT301W24T23/Checkin/blob/main/doc/Scrum%20Meetings.pdf)
+![](https://github.com/CMPUT301W24T23/Checkin/blob/main/doc/Scrum%20Meetings.pdf)
