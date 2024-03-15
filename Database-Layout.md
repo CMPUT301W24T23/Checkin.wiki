@@ -12,36 +12,46 @@ Phone
 
 Geotracking : Boolean
 
-Checkedin: Array
+Checkedin: Array of EventIds
 
-	EventID 
-
-ProfilePicture
+ProfilePicture : image as 64bit string
 
 # Organizer:
-Events : Array
-		: EventID
+
+Events : Array of EventID
+
 Geotracking : Boolean
-QRCodes : Array
-		QRCodeID
+
+QRCodes : Array of QRCodeID
+
 IsAdmin : Boolean
 
 # Event:
-Poster
+
+Poster : Image encoded as 64bit string
+
 Name
+
 Details
-OrganizerID
+
+OrganizerID : ID of organizer that created the event
 
 # Announcement:
+
 Title
+
 Message
 
 # ProfilePictures:
-UserID
+
+UserID - who it belongs to
 
 # Posters:
-EventID
+
+EventID - ID of event it's tied to
 
 # QRCodes:
-EvendID
-OrganizerID
+
+EventID - ID of event it's tied to
+
+OrganizerID - ID of organizer that created it
