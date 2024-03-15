@@ -1,13 +1,21 @@
 Database Collections:
 
 # Attendee:
+
 Name
+
 Homepage
+
 Email
+
 Phone
+
 Geotracking : Boolean
+
 Checkedin: Array
+
 			EventID 
+
 ProfilePicture
 
 # Organizer:
