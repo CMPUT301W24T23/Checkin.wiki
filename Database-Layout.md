@@ -12,7 +12,7 @@ Phone
 
 Geotracking : Boolean
 
-Checkedin: Collection (Array) of EventIds
+Checkedin: Collection with the key as the Event ID and value as number of times they were checked in/out of
 
 ProfilePicture : image as 64bit string
 
