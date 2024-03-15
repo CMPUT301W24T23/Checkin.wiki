@@ -12,17 +12,17 @@ Phone
 
 Geotracking : Boolean
 
-Checkedin: Array of EventIds
+Checkedin: Collection (Array) of EventIds
 
 ProfilePicture : image as 64bit string
 
 # Organizer:
 
-Events : Array of EventID
+Events : Collection (Array) of EventID
 
 Geotracking : Boolean
 
-QRCodes : Array of QRCodeID
+QRCodes : Collection (Array) of QRCodeID
 
 IsAdmin : Boolean
 
