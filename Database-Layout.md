@@ -14,7 +14,7 @@ Geotracking : Boolean
 
 Checkedin: Array
 
-			EventID 
+	EventID 
 
 ProfilePicture
 
