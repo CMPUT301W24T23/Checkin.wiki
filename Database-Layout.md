@@ -36,6 +36,10 @@ Details
 
 OrganizerID : ID of organizer that created the event
 
+Subscribers : array of attendees subscribed to receive notifications
+
+CheckInList : array of attendees currently checked in
+
 # Announcement:
 
 Title
