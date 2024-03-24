@@ -6,7 +6,7 @@ Samira -
 
 Fudu - 
 
-Reem - 
+Reem - Working on getting the API key for geolocation tracking and researching free options.
 
 Anurag -
 
@@ -20,7 +20,7 @@ Samira -
 
 Fudu - 
 
-Reem - 
+Reem - Implemented geolocation tracking where it shows the physical (GPS) location.
 
 Anurag -
 
