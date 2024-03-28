@@ -8,7 +8,7 @@ Fudu -
 
 Reem - Working on getting the API key for geolocation tracking and researching free options.
 
-Anurag -
+Anurag - Working on the Administrator part including login and navigation.
 
 Myles - Worked on more database functionality, integrated it with the User Profile fragment
 
@@ -22,7 +22,7 @@ Fudu -
 
 Reem - Implemented geolocation tracking where it shows the physical (GPS) location.
 
-Anurag -
+Anurag - Continued my work on the administrator part.
 
 Myles - Worked on integrating the profile pictures into the firebase database
 
