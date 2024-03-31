@@ -27,3 +27,17 @@ Anurag - Continued my work on the administrator part.
 Myles - Worked on integrating the profile pictures into the firebase database
 
 Sukh -
+
+# March 21-28
+ 
+Samira - 
+
+Fudu - 
+
+Reem - 
+
+Anurag -
+
+Myles - 
+
+Sukh -
