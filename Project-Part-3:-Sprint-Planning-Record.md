@@ -38,6 +38,20 @@ Reem -
 
 Anurag -
 
-Myles - 
+Myles - Fully integrated profile pictures and posters into the app
+
+Sukh -
+
+# March 29 - April 4
+ 
+Samira - 
+
+Fudu - 
+
+Reem - 
+
+Anurag -
+
+Myles - Standardized profile picture size, fixed retrieving events from firebase, unique event IDs
 
 Sukh -
