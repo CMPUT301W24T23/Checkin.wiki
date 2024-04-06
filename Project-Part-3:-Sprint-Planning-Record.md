@@ -36,7 +36,7 @@ Fudu -
 
 Reem - 
 
-Anurag -
+Anurag - Implemented browsing events and their details and attendees and deleting them.
 
 Myles - Fully integrated profile pictures and posters into the app
 
@@ -50,7 +50,7 @@ Fudu -
 
 Reem - 
 
-Anurag -
+Anurag - Implemented other functionalities of the admin including poster and profile pic browsing and removing.
 
 Myles - Standardized profile picture size, fixed retrieving events from firebase, unique event IDs
 
