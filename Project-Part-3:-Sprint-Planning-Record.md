@@ -34,7 +34,7 @@ Samira -
 
 Fudu - 
 
-Reem - Worked on implementing the functionality to allow organizers to delete events.
+Reem - Worked on implementing the functionality to allow organizers to delete events and modified event time and date layout for when creating an event.
 
 Anurag - Implemented browsing events and their details and attendees and deleting them.
 
