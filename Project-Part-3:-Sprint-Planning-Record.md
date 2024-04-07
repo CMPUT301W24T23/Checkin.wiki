@@ -20,7 +20,7 @@ Samira -
 
 Fudu - 
 
-Reem - Implemented geolocation tracking where it shows the physical (GPS) location.
+Reem - Implemented geolocation tracking where it shows the real-time location.
 
 Anurag - Continued my work on the administrator part.
 
@@ -34,7 +34,7 @@ Samira -
 
 Fudu - 
 
-Reem - 
+Reem - Worked on implementing the functionality to allow organizers to delete events.
 
 Anurag - Implemented browsing events and their details and attendees and deleting them.
 
@@ -48,7 +48,7 @@ Samira -
 
 Fudu - 
 
-Reem - 
+Reem - Implemented the feature to allow organizers to view attendees check-in locations.
 
 Anurag - Implemented other functionalities of the admin including poster and profile pic browsing and removing.
 
