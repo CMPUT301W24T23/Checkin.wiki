@@ -2,9 +2,9 @@
 
 # March 8-14
 
-Samira - 
+Samira - Worked on adding firebase functionality to the database, saving events, check in and sign up lists. Worked on integrating scanning QR code, and being able to send notifications and receive them. 
 
-Fudu - 
+Fudu - Working on camera stuff and QR code related parts.
 
 Reem - Working on getting the API key for geolocation tracking and researching free options.
 
@@ -16,9 +16,9 @@ Sukh -
 
 # March 15-21
 
-Samira - 
+Samira - Worked on finishing notification functionality.
 
-Fudu - 
+Fudu - Finishing reusing QR code in local and asking for help with the firebase.
 
 Reem - Implemented geolocation tracking where it shows the real-time location.
 
