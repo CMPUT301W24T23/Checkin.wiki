@@ -64,7 +64,7 @@ Fudu -
 
 Reem - 
 
-Anurag -
+Anurag - Improved segments visual representation, bug fixes and remaining admin functionalities.
 
 Myles - Attendee sign-up limit, mapping attendee check-in location, fixing bugs
 
