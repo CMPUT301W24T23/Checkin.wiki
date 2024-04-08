@@ -55,3 +55,17 @@ Anurag - Implemented other functionalities of the admin including poster and pro
 Myles - Standardized profile picture size, fixed retrieving events from firebase, unique event IDs
 
 Sukh - Worked on tests, made improvements on creating profiles fragment, fixing bugs.
+
+# April 4 - 8
+
+Samira - 
+
+Fudu - 
+
+Reem - 
+
+Anurag -
+
+Myles - Attendee sign-up limit, mapping attendee check-in location, fixing bugs
+
+Sukh - 
