@@ -2,7 +2,7 @@
 
 # March 8-14
 
-Samira - Worked on adding firebase functionality to the database, saving events, check in and sign up lists. Worked on integrating scanning QR code, and being able to send notifications and receive them. 
+Samira - Worked on adding firebase functionality to the database, saving events, check in and sign up lists. Worked on integrating scanning QR code, and being able to send notifications.
 
 Fudu - Working on camera stuff and QR code related parts.
 
