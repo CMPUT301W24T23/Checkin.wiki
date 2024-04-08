@@ -62,7 +62,7 @@ Samira - Worked on creating tests for attendee and organizer features, finished 
 
 Fudu - Testing all test and play with the app to report bugs if there is any
 
-Reem - 
+Reem - Worked creating unit tests for MapActivity and linking comments and sources.
 
 Anurag - Improved segments visual representation, bug fixes and remaining admin functionalities.
 
