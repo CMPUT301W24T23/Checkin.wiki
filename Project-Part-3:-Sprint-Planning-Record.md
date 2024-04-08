@@ -12,7 +12,7 @@ Anurag - Working on the Administrator part including login and navigation.
 
 Myles - Worked on more database functionality, integrated it with the User Profile fragment
 
-Sukh -
+Sukh - Worked on Profile functionality and storing profiles.
 
 # March 15-21
 
@@ -26,7 +26,7 @@ Anurag - Continued my work on the administrator part.
 
 Myles - Worked on integrating the profile pictures into the firebase database
 
-Sukh -
+Sukh - Worked with Myles in order to get the functionality done for converting profile pictures to Bit64 string to store in firebase.
 
 # March 21-28
  
@@ -40,7 +40,7 @@ Anurag - Implemented browsing events and their details and attendees and deletin
 
 Myles - Fully integrated profile pictures and posters into the app
 
-Sukh -
+Sukh - Worked with myles and samira for reusing QR codes. 
 
 # March 29 - April 4
  
@@ -54,4 +54,4 @@ Anurag - Implemented other functionalities of the admin including poster and pro
 
 Myles - Standardized profile picture size, fixed retrieving events from firebase, unique event IDs
 
-Sukh -
+Sukh - Worked on tests, made improvements on creating profiles fragment, fixing bugs.
