@@ -32,7 +32,7 @@ Sukh - Worked with Myles in order to get the functionality done for converting p
  
 Samira - Worked on finishing notification functionality, being able to send messages and receive notifications, and milestones
 
-Fudu - 
+Fudu - Finishing reusing QR code in local and asking for help with the firebase
 
 Reem - Worked on implementing the functionality to allow organizers to delete events and modified event time and date layout for when creating an event.
 
@@ -46,7 +46,7 @@ Sukh - Worked with myles and samira for reusing QR codes.
  
 Samira - Worked on being able to view an attendee's current and future events, real time attendance tracking and count for checked in attendees.
 
-Fudu - 
+Fudu - Scan jumping to event page
 
 Reem - Implemented the feature to allow organizers to view attendees check-in locations.
 
@@ -60,7 +60,7 @@ Sukh - Worked on tests, made improvements on creating profiles fragment, fixing 
 
 Samira - Worked on creating tests for attendee and organizer features, finished reusing qr code feature, making changes to sign up
 
-Fudu - 
+Fudu - Testing all test and play with the app to report bugs if there is any
 
 Reem - 
 
