@@ -58,7 +58,7 @@ Sukh - Worked on tests, made improvements on creating profiles fragment, fixing 
 
 # April 4 - 8
 
-Samira - Worked on creating tests for attendee and organizer features, finished reusing qr code feature, fixin
+Samira - Worked on creating tests for attendee and organizer features, finished reusing qr code feature, making changes to sign up
 
 Fudu - 
 
