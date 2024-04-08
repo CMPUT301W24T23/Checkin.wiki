@@ -30,7 +30,7 @@ Sukh - Worked with Myles in order to get the functionality done for converting p
 
 # March 21-28
  
-Samira - 
+Samira - Worked on finishing notification functionality, being able to send messages and receive notifications, and milestones
 
 Fudu - 
 
@@ -44,7 +44,7 @@ Sukh - Worked with myles and samira for reusing QR codes.
 
 # March 29 - April 4
  
-Samira - 
+Samira - Worked on being able to view an attendee's current and future events, real time attendance tracking and count for checked in attendees.
 
 Fudu - 
 
@@ -58,7 +58,7 @@ Sukh - Worked on tests, made improvements on creating profiles fragment, fixing 
 
 # April 4 - 8
 
-Samira - 
+Samira - Worked on creating tests for attendee and organizer features, finished reusing qr code feature, fixin
 
 Fudu - 
 
